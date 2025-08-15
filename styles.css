@@ -1,0 +1,116 @@
+/* Styling for Navbar */
+
+/* Ensure the body element is displayed as a block-level element and hide horizontal overflow */
+body{
+    display: block;          /* Makes the body a block-level element (default behavior) */
+    overflow-x: hidden;      /* Prevents horizontal scrolling */
+  }
+  
+  /* Set the background color of the navigation bar */
+  nav{
+    background-color: white; /* Sets the background color of the nav element to white */
+  }
+  
+  /* Style the image within the navbar brand */
+  .navbar-brand img {
+    max-height: 50px;        /* Restricts the maximum height of the image to 50px */
+  }
+  
+  /* Style the navbar brand text */
+  .navbar-brand{
+    font-size: 24px;            /* Sets the font size of the navbar brand text to 24px */
+    text-transform: uppercase;  /* Transforms the text to uppercase */
+    font-weight: 900;           /* Sets the font weight to 900 (bold) */
+    color: #683aa4;             /* Sets the text color to a specific shade of purple (#683aa4) */
+  }
+  
+  /* Style the links within the navbar */
+  nav ul li a{
+    color: #a9a9a9;             /* Sets the color of the links to light gray (#a9a9a9) */
+    font-size: 22px;            /* Sets the font size of the links to 22px */
+    margin: auto 10px;          /* Sets vertical margins to auto and horizontal margins to 10px */
+  }
+  
+  /* Change the color of links within the navbar on hover */
+  nav ul li a:hover{
+    color: #683aa4;             /* Changes the link color to the same shade of purple (#683aa4)     
+                                             when hovered */
+  }
+  
+  #headerCarousel {
+    width: 100vw;  /* Full browser width */
+    height: 900px;
+    overflow: hidden;
+    margin: 0;
+  }
+  
+  .carousel-inner,
+  .carousel-item {
+    height: 100%;
+  }
+  
+  .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crops but keeps proportions */
+  }
+
+
+
+  .fixed-img {
+    width: auto!important;   /* force same width */
+    height: 400px !important;  /* force same height */
+    object-fit: cover !important; /* crop to fit */
+    display: block;
+    margin: 0 auto;
+  }
+  
+
+  .colored-background {
+    background-color: #d1e7dd; /* Example: light green */
+    padding: 15px;             /* some spacing */
+    border-radius: 8px;        /* optional rounded corners */
+  }
+
+  
+
+  .colored-background {
+    background-color: #d1e7dd; /* Example: light green */
+    padding: 15px;             /* some spacing */
+    border-radius: 8px;        /* optional rounded corners */
+  }
+
+  .image-section {
+    width: 100vw;
+    max-width: 100vw;
+    position: relative;
+    padding: 20px;
+  }
+  
+  .image-section .row {
+    display: flex;
+    justify-content: space-evenly; /* space out images */
+    align-items: center;
+    flex-wrap: wrap; /* allow wrapping on small screens */
+  }
+  
+  .image-section .col-md-4 {
+    flex: 0 0 auto; /* don't shrink */
+    max-width: none; /* ignore Bootstrap's col-md-4 max-width */
+  }
+  
+  .image-section img.fixed-img {
+    height: auto;       /* don't force height */
+    width: auto;        /* don't force width */
+    max-height: 300px;  /* limit size so they’re consistent */
+    object-fit: contain; /* make sure details aren’t cropped */
+  }
+  
+  .image-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #750000;
+    z-index: -1;
+  }
+  
